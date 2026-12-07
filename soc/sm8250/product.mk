@@ -19,6 +19,18 @@ endif
 PRODUCT_PACKAGES += \
     init.mainline.qcom.sm8250.rc
 
+# Modem
+PRODUCT_PACKAGES += \
+    pd-mapper \
+    pd-mapper.rc \
+    rmtfs \
+    rmtfs.rc \
+    tqftpserv \
+    tqftpserv.rc
+
+PRODUCT_VENDOR_PROPERTIES += \
+    vendor.qcom.modem.enable?=1
+
 # QRTR
 PRODUCT_PACKAGES += \
     qrtr-cfg
