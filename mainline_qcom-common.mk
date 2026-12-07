@@ -80,7 +80,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 ifneq ($(TARGET_QCOM_SOC_FAMILY_IS_LEGACY),true)
 ifeq ($(TARGET_GRAPHICS),mesa)
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.surface_flinger.supports_background_blur=1
+    ro.surface_flinger.supports_background_blur?=1
 endif
 endif
 
