@@ -1,0 +1,258 @@
+{
+    "Sensors":[
+        {
+            "Name":"cpu0-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu1-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu2-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu3-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu4-top-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu4-bottom-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu5-top-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu5-bottom-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu6-top-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu6-bottom-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu7-top-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cpu7-bottom-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cluster0-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"cluster1-thermal",
+            "Type":"CPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"gpu-top-thermal",
+            "Type":"GPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"gpu-bottom-thermal",
+            "Type":"GPU",
+            "Throttling":[
+                {
+                    "Type": "Hot",
+                    "Severe": 90,
+                    "Shutdown": 110
+                }
+            ]
+        },
+        {
+            "Name":"max170xx_battery",
+            "Type":"BATTERY",
+            "Optional":true
+        },
+        {
+            "Name":"pm8150-thermal",
+            "Type":"UNKNOWN",
+            "Optional":true
+        },
+        {
+            "Name":"pm8150b-thermal",
+            "Type":"BATTERY",
+            "Optional":true
+        },
+        {
+            "Name":"pm8150l-thermal",
+            "Type":"SKIN",
+            "Optional":true
+        },
+        {
+            "Name":"mem-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"wlan-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"camera-thermal",
+            "Type":"SKIN"
+        },
+        {
+            "Name":"video-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"aoss0-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"aoss1-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"q6-hvx-thermal",
+            "Type":"NPU"
+        },
+        {
+            "Name":"compute-thermal",
+            "Type":"UNKNOWN"
+        },
+        {
+            "Name":"npu-thermal",
+            "Type":"NPU"
+        }
+    ],
+    "CoolingDevices":[
+        {
+            "Name":"cpufreq-cpu0",
+            "Type":"CPU",
+            "Optional":true
+        },
+        {
+            "Name":"cpufreq-cpu4",
+            "Type":"CPU",
+            "Optional":true
+        },
+        {
+            "Name":"cpufreq-cpu7",
+            "Type":"CPU",
+            "Optional":true
+        },
+        {
+            "Name":"devfreq-3d00000.gpu",
+            "Type":"GPU",
+            "Optional":true
+        }
+    ]
+}
