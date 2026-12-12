@@ -8,3 +8,6 @@ persist.vendor.usb.		u:object_r:vendor_usb_prop:s0
 
 # Remoteproc
 vendor.remoteproc.		u:object_r:vendor_remoteproc_prop:s0
+
+# Codec2
+ro.vendor.v4l2_codec2.		u:object_r:vendor_v4l2_codec2_prop:s0 prefix
