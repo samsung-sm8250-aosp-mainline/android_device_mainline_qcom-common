@@ -21,18 +21,28 @@ PRODUCT_PACKAGES += \
 
 # Media
 ifeq ($(TARGET_MEDIA_C2_HAL),v4l2_codec2)
+ifeq ($(TARGET_QCOM_USE_IRIS),true)
+PRODUCT_COPY_FILES += \
+    $(MAINLINE_QCOM_COMMON_SOC_PATH)/media/media_codecs_c2_iris.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.v4l2_codec2.encoder.supported.h264=true \
+    ro.vendor.v4l2_codec2.decode_concurrent_instances=2 \
+    ro.vendor.v4l2_codec2.encode_concurrent_instances=1
+else
 PRODUCT_COPY_FILES += \
     $(MAINLINE_QCOM_COMMON_SOC_PATH)/media/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml
 
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.vendor.v4l2_codec2.decoder.supported.h264=true \
-    ro.vendor.v4l2_codec2.decoder.supported.hevc=true \
     ro.vendor.v4l2_codec2.decoder.supported.vp8=true \
-    ro.vendor.v4l2_codec2.decoder.supported.vp9=true \
     ro.vendor.v4l2_codec2.decode_concurrent_instances=16 \
     ro.vendor.v4l2_codec2.encode_concurrent_instances=16
+endif
 
 PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.v4l2_codec2.decoder.supported.h264=true \
+    ro.vendor.v4l2_codec2.decoder.supported.hevc=true \
+    ro.vendor.v4l2_codec2.decoder.supported.vp9=true \
     debug.stagefright.c2-poolmask=0x1f50000
 
 TARGET_V4L2_CODEC2_USE_EXAMPLE_CONFIGURATION := false
