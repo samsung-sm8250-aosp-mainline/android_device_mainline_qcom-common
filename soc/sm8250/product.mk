@@ -27,8 +27,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.v4l2_codec2.encoder.supported.h264=true \
-    ro.vendor.v4l2_codec2.decode_concurrent_instances=2 \
-    ro.vendor.v4l2_codec2.encode_concurrent_instances=1
+    ro.vendor.v4l2_codec2.decode_concurrent_instances=8 \
+    ro.vendor.v4l2_codec2.encode_concurrent_instances=4
 else
 PRODUCT_COPY_FILES += \
     $(MAINLINE_QCOM_COMMON_SOC_PATH)/media/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml

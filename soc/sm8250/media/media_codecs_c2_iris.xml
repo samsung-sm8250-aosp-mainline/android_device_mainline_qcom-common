@@ -2,38 +2,38 @@
 <MediaCodecs>
    <Encoders>
        <MediaCodec name="c2.v4l2.avc.encoder" type="video/avc">
-           <Limit name="size" min="128x128" max="1920x1088" />
+           <Limit name="size" min="128x128" max="4096x4096" />
            <Limit name="alignment" value="2x2" />
            <Limit name="block-size" value="16x16" />
-           <Limit name="blocks-per-second" range="1-244800" />
-           <Limit name="bitrate" range="32000-40000000" />
-           <Limit name="concurrent-instances" max="1" />
+           <Limit name="blocks-per-second" range="1-979200" />
+           <Limit name="bitrate" range="32000-100000000" />
+           <Limit name="concurrent-instances" max="4" />
        </MediaCodec>
    </Encoders>
    <Decoders>
        <MediaCodec name="c2.v4l2.avc.decoder" type="video/avc">
-           <Limit name="size" min="128x128" max="1920x1088" />
+           <Limit name="size" min="128x128" max="4096x4096" />
            <Limit name="alignment" value="2x2" />
            <Limit name="block-size" value="16x16" />
-           <Limit name="blocks-per-second" range="1-244800" />
-           <Limit name="bitrate" range="1-40000000" />
-           <Limit name="concurrent-instances" max="2" />
+           <Limit name="blocks-per-second" range="1-2073600" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="8" />
        </MediaCodec>
        <MediaCodec name="c2.v4l2.hevc.decoder" type="video/hevc">
-           <Limit name="size" min="128x128" max="1920x1088" />
+           <Limit name="size" min="128x128" max="4096x4096" />
            <Limit name="alignment" value="2x2" />
            <Limit name="block-size" value="16x16" />
-           <Limit name="blocks-per-second" range="1-244800" />
-           <Limit name="bitrate" range="1-40000000" />
-           <Limit name="concurrent-instances" max="2" />
+           <Limit name="blocks-per-second" range="1-2073600" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="8" />
        </MediaCodec>
        <MediaCodec name="c2.v4l2.vp9.decoder" type="video/x-vnd.on2.vp9">
-           <Limit name="size" min="128x128" max="1920x1088" />
+           <Limit name="size" min="128x128" max="4096x4096" />
            <Limit name="alignment" value="2x2" />
            <Limit name="block-size" value="16x16" />
-           <Limit name="blocks-per-second" range="1-244800" />
-           <Limit name="bitrate" range="1-40000000" />
-           <Limit name="concurrent-instances" max="2" />
+           <Limit name="blocks-per-second" range="1-2073600" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="6" />
        </MediaCodec>
    </Decoders>
 </MediaCodecs>
