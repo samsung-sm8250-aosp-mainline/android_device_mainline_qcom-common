@@ -1,4 +1,12 @@
+# Block
+/sys/devices/platform/soc@0/1d84000\.ufshc/host0/target0\:0\:0/0\:0\:0\:[0-7]/block/sd[a-h](/.*)?	u:object_r:sysfs_devices_block:s0
+/sys/devices/platform/soc@0/1d84000\.ufshc/host0/target0\:0\:0/0\:0\:0\:[0-7]/scsi_generic(/.*)?	u:object_r:vendor_sysfs_scsi_target:s0
+/sys/devices/platform/soc@0/8804000\.mmc/mmc_host/mmc[0-9]+/mmc[0-9]+\:[^/]+/block/mmcblk[0-9]+(/.*)?	u:object_r:sysfs_devices_block:s0
+
 # Block devices
 /dev/block/platform/soc@0/1d84000\.ufshc/by-name/fsc		u:object_r:modem_block_device:s0
 /dev/block/platform/soc@0/1d84000\.ufshc/by-name/fsg		u:object_r:modem_block_device:s0
+/dev/block/platform/soc@0/1d84000\.ufshc/by-name/metadata	u:object_r:metadata_block_device:s0
+/dev/block/platform/soc@0/1d84000\.ufshc/by-name/misc		u:object_r:misc_block_device:s0
 /dev/block/platform/soc@0/1d84000\.ufshc/by-name/modemst[12]	u:object_r:modem_block_device:s0
+/dev/block/platform/soc@0/1d84000\.ufshc/by-name/userdata	u:object_r:userdata_block_device:s0
