@@ -1,4 +1,18 @@
+# GPU
+genfscon sysfs /devices/platform/soc@0/3d00000.gpu			u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/soc@0/ae00000.display-subsystem	u:object_r:sysfs_gpu:s0
+
+# IIO
+genfscon sysfs /devices/platform/soc@0/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:adc@3100	u:object_r:vendor_sysfs_iio:s0
+
 # Remoteproc
 genfscon sysfs /devices/platform/soc@0/17300000.remoteproc/remoteproc/remoteproc	u:object_r:vendor_sysfs_remoteproc:s0
+genfscon sysfs /devices/platform/soc@0/5c00000.remoteproc/modalias			u:object_r:vendor_sysfs_remoteproc:s0
 genfscon sysfs /devices/platform/soc@0/5c00000.remoteproc/remoteproc/remoteproc		u:object_r:vendor_sysfs_remoteproc:s0
 genfscon sysfs /devices/platform/soc@0/8300000.remoteproc/remoteproc/remoteproc		u:object_r:vendor_sysfs_remoteproc:s0
+
+# RTC
+genfscon sysfs /devices/platform/soc@0/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:rtc@6000/rtc/rtc0	u:object_r:sysfs_rtc:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/soc@0/c265000.thermal-sensor/wakeup	u:object_r:sysfs_wakeup:s0
