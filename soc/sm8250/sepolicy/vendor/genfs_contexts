@@ -4,7 +4,9 @@ genfscon sysfs /devices/platform/soc@0/ae00000.display-subsystem	u:object_r:sysf
 
 # IIO
 genfscon sysfs /devices/platform/soc@0/c440000.spmi/spmi-0/0-00/c440000.spmi:pmic@0:adc@3100	u:object_r:vendor_sysfs_iio:s0
+genfscon sysfs /devices/platform/soc@0/c440000.spmi/spmi-0/0-04/c440000.spmi:pmic@4:adc@3100	u:object_r:vendor_sysfs_iio:s0
 genfscon sysfs /firmware/devicetree/base/soc@0/spmi@c440000/pmic@0/adc@3100			u:object_r:vendor_sysfs_iio:s0
+genfscon sysfs /firmware/devicetree/base/soc@0/spmi@c440000/pmic@4/adc@3100			u:object_r:vendor_sysfs_iio:s0
 
 # Remoteproc
 genfscon sysfs /devices/platform/soc@0/17300000.remoteproc/modalias			u:object_r:vendor_sysfs_remoteproc:s0
