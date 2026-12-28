@@ -217,6 +217,12 @@
             <Audio codec="aac" bitRate="96000" sampleRate="48000" channels="1" />
         </EncoderProfile>
 
+        <!-- 6K: the size that the front camera of r8q has above UHD -->
+        <EncoderProfile quality="8kuhd" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="80000000" width="6528" height="3672" frameRate="30" />
+            <Audio codec="aac" bitRate="96000" sampleRate="48000" channels="1" />
+        </EncoderProfile>
+
 	<!-- Iffy! Lets pretend vga (640x480) is 480p! -->
         <EncoderProfile quality="480p" fileFormat="mp4" duration="30">
             <Video codec="h264"
@@ -272,8 +278,8 @@
     -->
     <VideoEncoderCap name="h264" enabled="true"
         minBitRate="64000" maxBitRate="100000000"
-        minFrameWidth="176" maxFrameWidth="3840"
-        minFrameHeight="144" maxFrameHeight="2160"
+        minFrameWidth="176" maxFrameWidth="8192"
+        minFrameHeight="144" maxFrameHeight="8192"
         minFrameRate="15" maxFrameRate="120" />
 
     <VideoEncoderCap name="h263" enabled="true"
